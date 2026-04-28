@@ -22,10 +22,6 @@ export const CartSidebar = () => {
       <SheetContent>
         <SheetHeader>
           <SheetTitle>Carrinho</SheetTitle>
-          <SheetDescription className="sr-only">
-            "Este é o seu carrinho de compras, onde você pode revisar os itens
-            antes de finalizar a compra."
-          </SheetDescription>
         </SheetHeader>
 
         <div className="flex flex-col gap-5 my-3">...</div>
